@@ -14,6 +14,8 @@ Various extensions that don't fit a particular category.
 
 Calculates the duration in terms business hours between two dates.
 
+_Original contribution by [Chris Van Der Merwe](https://trailblazer.me/id/cvandermerwe1)_
+
 **Type:** Invocable Action
 
 **Inputs:**
