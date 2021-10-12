@@ -10,7 +10,7 @@ These extensions deal with record collections.
 - [Get Record at Index](#get-record-at-index)
 - [Join Record Lists](#join-record-lists)
 - [Remove Record](#remove-record)
-- [Sort Record List](#sort-record-list)
+- [Sort Record List](#sort-record-list-deprecated) (deprecated)
 - [Update Record List With Map](#update-record-list-with-map)
 
 ℹ️ These components are part of the **Apex Formula Evaluator** package.
@@ -192,9 +192,11 @@ Removes the record at a specific index in a list.
 
 ---
 
-## Sort Record List
+## Sort Record List (deprecated)
 
 Sorts a record list with multiple sort keys.
+
+**Deprecated:** use Flow's native Collection Sort element.
 
 **Type:** Invocable Action
 
