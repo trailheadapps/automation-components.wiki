@@ -3,7 +3,9 @@
 - **[Apex Formula Evaluator](apex-formula-evaluator)**
 - **[Collections](collections)**
   - [Add or Insert Record](collections#add-or-insert-record)
+  - [Aggregate Record List](collections#aggregate-record-list)
   - [Clone Record List](collections#clone-record-list)
+  - [Dedupe Record List](collections#dedupe-record-list)
   - [Extract Strings From Records](collections#extract-strings-from-records)
   - [Filter Records With Formula](collections#filter-records-with-formula) ℹ️
   - [Filter Records With Field Value](collections#filter-records-with-field-value)
