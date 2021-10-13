@@ -3,7 +3,9 @@ These extensions deal with record collections.
 **Table of content**
 
 - [Add or Insert Record](#add-or-insert-record)
+- [Aggregate Record List](#aggregate-record-list)
 - [Clone Record List](#clone-record-list)
+- [Dedupe Record List](#dedupe-record-list)
 - [Extract Strings From Records](#extract-strings-from-records)
 - [Filter Records With Formula](#filter-records-with-formula) ℹ️
 - [Filter Records With Field Value](#filter-records-with-field-value)
@@ -39,6 +41,30 @@ Adds or inserts a record in a list.
 
 ---
 
+## Aggregate Record List
+
+Calculates an aggregate operation (sum, average...) on a list of records.
+
+**Type:** Invocable Action
+
+**Inputs:**
+
+| Name       | Type            | Description                    |
+| ---------- | --------------- | ------------------------------ |
+| collection | `List<SObject>` | Record list                    |
+| fieldName  | `String`        | The API name of the field on which the aggregate operation is being run. Values of the field must be parseable as `Decimal`. |
+| operation  | `String`        | The aggregate function that will be used. One of: `SUM`, `AVERAGE`, `MIN`, `MAX` |
+| defaultValueForNullFields | `Decimal` | Default value used when a field is null. |
+
+**Outputs:**
+
+| Name          | Type      | Description         |
+| ------------- | --------- | ------------------- |
+| decimalResult | `Decimal` | Aggregate operation result as a Decimal. |
+| stringResult  | `String`  | Aggregate operation result as a String.  |
+
+---
+
 ## Clone Record List
 
 Clones a list of records.
@@ -56,6 +82,27 @@ Clones a list of records.
 | Name       | Type            | Description        |
 | ---------- | --------------- | ------------------ |
 | collection | `List<SObject>` | Cloned record list |
+
+---
+
+## Dedupe Record List
+
+Builds a list of records with unique field values.
+
+**Type:** Invocable Action
+
+**Inputs:**
+
+| Name       | Type            | Description |
+| ---------- | --------------- | ----------- |
+| collection | `List<SObject>` | Record list |
+| fieldName  | `String`        | API name of the field that holds the unicity key |
+
+**Outputs:**
+
+| Name       | Type            | Description         |
+| ---------- | --------------- | ------------------- |
+| collection | `List<SObject>` | Deduped record list |
 
 ---
 
