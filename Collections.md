@@ -89,6 +89,8 @@ Clones a list of records.
 
 Builds a list of records with unique field values.
 
+_Inspired by Adam White & Danny Tilton_
+
 **Type:** Invocable Action
 
 **Inputs:**
