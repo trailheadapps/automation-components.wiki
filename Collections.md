@@ -116,16 +116,19 @@ Extracts specific field values as strings from a list of records.
 
 **Inputs:**
 
-| Name       | Type            | Description |
-| ---------- | --------------- | ----------- |
-| collection | `List<SObject>` | Record list |
-| fieldName  | `String`        | Field name  |
+| Name             | Type            | Description                                                                |
+| ---------------- | --------------- | -------------------------------------------------------------------------- |
+| collection       | `List<SObject>` | Record list                                                                |
+| fieldName        | `String`        | Field name                                                                 |
+| removeDuplicates | `Boolean`       | Remove duplicates from output                                              |
+| joinDelimiter    | `String`        | Join delimiter used to produce `joinedValues` output. Defaults to a comma. |
 
 **Outputs:**
 
-| Name   | Type           | Description          |
-| ------ | -------------- | -------------------- |
-| values | `List<String>` | List of field values |
+| Name         | Type           | Description                                                    |
+| ------------ | -------------- | -------------------------------------------------------------- |
+| values       | `List<String>` | List of field values                                           |
+| joinedValues | `String`       | List of field values joined into a string with `joinDelimiter` |
 
 ---
 
